@@ -1,0 +1,33 @@
+{
+    "name": "ksfraser/ksf-caching",
+    "description": "Multi-backend caching abstraction layer supporting Redis, Database, File, and Memory backends with TTL and statistics",
+    "type": "library",
+    "license": "MIT",
+    "version": "0.1.0",
+    "homepage": "https://github.com/ksfraser/ksf-caching",
+    "authors": [
+        {
+            "name": "KSF Development Team",
+            "email": "dev@ksfraser.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ksfraser\\Caching\\": "src/Ksfraser/Caching/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --configuration phpunit.xml"
+    }
+}
